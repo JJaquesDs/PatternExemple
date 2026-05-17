@@ -15,3 +15,10 @@ class UserRead(UserBase):
     user_id: int
     nome: str
     email: str
+
+
+class UserReadPassword(UserBase):
+    """ Classe schema para ler 'Usuários' com senha (hash) — uso interno """
+
+    user_id: int
+    senha: str
