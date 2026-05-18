@@ -7,6 +7,7 @@ class UserCreate(UserBase):
     nome: str
     email: str
     senha: str
+    is_active: bool = True
 
 
 class UserRead(UserBase):
@@ -15,6 +16,7 @@ class UserRead(UserBase):
     user_id: int
     nome: str
     email: str
+    is_active: bool
 
 
 class UserReadPassword(UserBase):
