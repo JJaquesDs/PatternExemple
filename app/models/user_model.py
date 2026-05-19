@@ -8,6 +8,7 @@ class UserBase(SQLModel):
     """ Classe Base (para reutilização no sistema)"""
     nome: str = Field(nullable=False, index=True, max_length=45)
     email: str = Field(nullable=False, max_length=45)
+    is_active: bool = Field(default=True, nullable=False)
 
 
 class Users(UserBase, table=True):
